@@ -1,0 +1,9 @@
+# Windows 10/11 x64 build baseline. Qt 6.11 supports Windows 10 1809+.
+-r build.txt
+PySide6==6.11.2
+numpy==2.5.4
+pyinstaller==6.22.3
+mcap==1.5.0
+lz4==4.4.5
+zstandard==0.25.0
+cryptography==50.0.2

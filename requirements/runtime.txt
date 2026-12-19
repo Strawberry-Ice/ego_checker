@@ -1,0 +1,10 @@
+PySide6>=6.4
+numpy>=1.24.4
+# MCAP 读取和压缩格式支持，以及 Python 3.11 之前的 TOML 解析
+mcap>=1.0
+lz4>=4.0
+zstandard>=0.19
+tomli>=2.0; python_version < "3.11"
+# ffmpeg (可选, 仅帧截取 / SEI 需要): 请单独安装并加入 PATH
+# 加密录制解密（key.enc 的 RSA-OAEP 解包；仅加密数据需要）
+cryptography>=42.0

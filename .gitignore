@@ -1,0 +1,49 @@
+# Local Python environment and packaging outputs.
+/.venv/
+/build/
+/dist/
+/install/
+/.windows-vm/
+/.venv-windows/
+# Local ffmpeg binary (restore from .cache/windows-dependencies when building).
+/ffmpeg.exe
+
+# Analysis outputs and local test data.
+/fsync_result*.csv
+/fsync_report*.html
+/Ego同步帧测试报告*.html
+/frame_dumps/
+/sei_extracted/
+/log/
+/_build.log
+*.bak
+
+# Python caches and local analysis output.
+__pycache__/
+*.pyc
+*.py[od]
+/.cache/
+/fsync_output*/
+/src/ego_checker/resources/version.toml
+*.egg-info/
+
+# Local virtual machine images and installation media.
+*.qcow2
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.iso
+
+# Ignore both a local VM directory and a link to the shared environment.
+/.windows-vm
+
+# Linux core dump：仅 core 或 core.<数字PID> 文件，不忽略同名目录和源码。
+core
+!core/
+core.[0-9]*
+!core.[0-9]*[!0-9]*
+!core.[0-9]*/
+
+# v0.1.9 runtime data: history, schedules, export state and default exports.
+/data/

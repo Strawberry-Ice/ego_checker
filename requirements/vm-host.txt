@@ -1,0 +1,2 @@
+# Only needed to create the unattended installation CD on Ubuntu.
+pycdlib==1.21.0

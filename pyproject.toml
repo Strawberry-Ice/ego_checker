@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "tomli>=2.0; python_version < '3.11'"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ego-checker"
+dynamic = ["version", "dependencies"]
+requires-python = ">=3.8"
+description = "多设备录制数据同步与完整性检查工具"
+
+[project.optional-dependencies]
+diagnostics = ["opencv-python", "numpy", "PyYAML", "Pillow"]
+
+[project.scripts]
+ego-checker = "ego_checker.app.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ego_checker = ["resources/*.png", "resources/*.ico", "resources/*.svg", "resources/version.toml"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements/runtime.txt"]}

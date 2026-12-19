@@ -1,0 +1,2 @@
+include config/version.toml requirements/*.txt setup.py
+recursive-include src/ego_checker/resources *.png *.ico *.svg *.toml
